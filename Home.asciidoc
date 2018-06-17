@@ -1,0 +1,5 @@
+Introduction
+The calculator is an application on every PC that is very practical and can be essential in some cases. It is simple, but very important and can be used in many occasions like school, test, business and anything that is connected to some sort of calculations.The basic calculator can perform following operations: addition(+), subtraction(-), multiplication(*), division(/).
+
+Addition
+That is one of the functions that are used most often. It is simple for the user to use this function of the application. The first thing the user has to do is to choose two numbers, that he wants to see the sum of. After that he should type the first first one with the help of the number buttons. Ones he done this, he should hit the button with the addition sign on it(+) and afterwords he should type the second number. When the user finishes, he should hit the button with the equal sign on it(=). The sum of the two numbers appears on the screen and the user can read it and use it.
